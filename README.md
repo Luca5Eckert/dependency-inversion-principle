@@ -1,3 +1,4 @@
-1- A classe utiliza uma classe com detalhes de implementações. Isso causa, além de uma dependência, uma manunteção dificil. Já que se mexer no EmailService o Recuperador de senha vai ter que ser alterado.
 
-3- Na classe main mostra que uma simples condicional pode alterar a implementação. Facilitando a manunteção
+1. A classe apresenta um alto nível de **acoplamento**, pois depende diretamente de detalhes de implementação em vez de uma abstração. Isso torna a manutenção frágil: qualquer alteração interna no `EmailService` gera um efeito cascata que obriga a modificação do `RecuperadorDeSenha`, violando o princípio de que classes de alto nível não devem depender de implementações concretas.
+
+3.  A estrutura na classe `Main` demonstra como a **Inversão de Controle** facilita a evolução do sistema. Através de uma lógica simples, é possível alternar entre diferentes implementações de forma transparente. Isso simplifica a manutenção e permite a expansão das funcionalidades (como adicionar novos provedores de envio) sem a necessidade de alterar o núcleo da regra de negócio.
