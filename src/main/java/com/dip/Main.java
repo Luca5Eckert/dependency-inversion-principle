@@ -1,4 +1,4 @@
-package com.isp;
+package com.dip;
 
 public class Main {
 }
